@@ -1,0 +1,253 @@
+@import '../../styles/variables.scss';
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2.5rem;
+    background-color: $bg-dark;
+    border-bottom: 1px solid $border-color;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.leftNav {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: $text-primary;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    font-size: 0.9rem;
+}
+
+.navLinks {
+    display: flex;
+    gap: 1.8rem;
+
+    a {
+        color: $text-secondary;
+        text-decoration: none;
+        font-size: 0.85rem;
+        position: relative;
+        transition: color 0.2s;
+
+        &:hover,
+        &.active {
+            color: $text-primary;
+        }
+
+        &.active::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -14px;
+            height: 2px;
+            background-color: $accent-lime;
+            border-radius: 2px;
+        }
+    }
+}
+
+.rightNav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.iconBtn {
+    background: none;
+    border: none;
+    color: $text-secondary;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #27302b;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.signInBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: $accent-lime;
+    color: #0e1110;
+    font-family: $font-sans;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.45rem 0.9rem;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+
+    &:hover {
+        background-color: $accent-lime-hover;
+    }
+}
+
+.signOutBtn {
+    background: none;
+    border: 1px solid $border-color;
+    color: $text-secondary;
+    font-family: $font-sans;
+    font-size: 0.72rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+        color: $text-primary;
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+}
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    background-color: $bg-dark;
+    border-bottom: 1px solid $border-color;
+
+    @media (min-width: $breakpoint-mobile) {
+        padding: 1rem 2.5rem;
+    }
+}
+
+.leftNav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        gap: 2.5rem;
+    }
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    font-size: 0.85rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        font-size: 0.9rem;
+    }
+}
+
+.navLinks {
+    display: none;
+
+    @media (min-width: $breakpoint-mobile) {
+        display: flex;
+        gap: 1.8rem;
+    }
+
+    a {
+        color: $text-secondary;
+        text-decoration: none;
+        font-size: 0.85rem;
+        position: relative;
+        transition: color 0.2s;
+
+        &:hover,
+        &.active {
+            color: $text-primary;
+        }
+
+        &.active::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -14px;
+            height: 2px;
+            background-color: $accent-lime;
+            border-radius: 2px;
+        }
+    }
+}
+
+.rightNav {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.iconBtn {
+    background: none;
+    border: none;
+    color: $text-secondary;
+    cursor: pointer;
+    padding-top:0.4rem;
+
+}
+
+.avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #27302b;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.signInBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background-color: $accent-lime;
+    color: #0e1110;
+    font-family: $font-sans;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 0.45rem 0.9rem;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+
+    &:hover {
+        background-color: $accent-lime-hover;
+    }
+}
+
+.signOutBtn {
+    background: none;
+    border: 1px solid $border-color;
+    color: $text-secondary;
+    font-family: $font-sans;
+    font-size: 0.72rem;
+    padding: 0.35rem 0.65rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+        color: $text-primary;
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+}

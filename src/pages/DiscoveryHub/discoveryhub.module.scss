@@ -1,0 +1,389 @@
+/* src/pages/DiscoveryHub.module.scss */
+@import '../../styles/variables.scss';
+
+.appShell {
+    min-height: 100vh;
+    background-color: $bg-dark;
+    color: $text-primary;
+    font-family: $font-sans;
+}
+
+.mainContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 4rem;
+}
+
+.topNotice {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    color: $text-muted;
+    margin-bottom: 2rem;
+}
+
+.heroTextRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+
+    .kicker {
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;
+        color: $text-muted;
+    }
+
+    .title {
+        font-size: 2.8rem;
+        font-weight: 400;
+        margin: 0.2rem 0;
+    }
+
+    .subText {
+        font-size: 0.85rem;
+        color: $text-secondary;
+        margin: 0;
+    }
+}
+
+.weatherInfo {
+    text-align: right;
+    font-size: 0.75rem;
+
+    small {
+        display: block;
+        font-size: 0.6rem;
+        color: $text-muted;
+        margin-top: 0.2rem;
+    }
+}
+
+.cardsGrid {
+    display: flex;
+   flex-wrap: wrap;
+    gap: 1.75rem;
+    justify-content: space-between;
+    margin-bottom: 2.5rem;
+}
+
+.appShell {
+    min-height: 100vh;
+    background-color: $bg-dark;
+    color: $text-primary;
+    font-family: $font-sans;
+}
+.userReviewHeading{
+    font-weight: 500;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    
+}
+.mainContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 1rem 3rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        padding: 1.5rem 2rem 4rem;
+    }
+}
+
+.topNotice {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.08em;
+    color: $text-muted;
+    margin-bottom: 1.5rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        flex-direction: row;
+        justify-content: space-between;
+        font-size: 0.62rem;
+        margin-bottom: 2rem;
+    }
+}
+
+.heroTextRow {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 2rem;
+    }
+
+    .kicker {
+        font-size: 0.6rem;
+        letter-spacing: 0.1em;
+        color: $text-muted;
+
+        @media (min-width: $breakpoint-mobile) {
+            font-size: 0.65rem;
+        }
+    }
+
+    .title {
+        font-size: 2.1rem;
+        font-weight: 400;
+        margin: 0.2rem 0;
+    font-family: Georgia, "Times New Roman", Times, serif;
+        @media (min-width: $breakpoint-mobile) {
+            font-size: 2.8rem;
+        }
+    }
+
+    .subText {
+        font-size: 0.8rem;
+        color: $text-secondary;
+        margin: 0;
+
+        @media (min-width: $breakpoint-mobile) {
+            font-size: 0.85rem;
+        }
+    }
+}
+
+.weatherInfo {
+    text-align: left;
+    font-size: 0.72rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        text-align: right;
+        font-size: 0.75rem;
+    }
+
+    small {
+        display: block;
+        font-size: 0.58rem;
+        color: $text-muted;
+        margin-top: 0.1rem;
+    }
+}
+.tilesText{
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-weight: 500;
+    font-size: 1.8rem;
+}
+.cardsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-bottom: 2rem;
+
+    @media (min-width: 600px) {
+        grid-template-columns: repeat(2, 1fr); // Tablet: 2 columns
+    }
+
+    @media (min-width: $breakpoint-tablet) {
+        grid-template-columns: repeat(4, 1fr); // Desktop: 4 columns as per screenshot
+        gap: 1.25rem;
+        margin-bottom: 2.5rem;
+    }
+}
+
+.sectionBlock {
+    margin-bottom: 2.5rem;
+}
+
+.sectionHeaderRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 1rem;
+
+    .tilesText {
+        margin: 0;
+    }
+}
+
+.monoMeta {
+    font-family: $secondary-font;
+    font-size: 0.62rem;
+    letter-spacing: 0.1em;
+    color: $text-muted;
+}
+
+.viewAllLink {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: $accent-lime;
+    text-decoration: none;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+.statsBar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    background-color: $bg-card;
+    border: 1px solid $border-color;
+    border-radius: 12px;
+    padding: 1.1rem 1.4rem;
+    margin-bottom: 2.25rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+.statItem {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.statValue {
+    font-family: $font-serif;
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: $text-primary;
+}
+
+.statLabel {
+    font-family: $secondary-font;
+    font-size: 0.58rem;
+    letter-spacing: 0.12em;
+    color: $text-muted;
+}
+
+.alertsGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.alertCard {
+    background-color: $bg-card;
+    border: 1px solid $border-color;
+    border-radius: 12px;
+    padding: 1rem 1.1rem;
+}
+
+.alertTop {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.45rem;
+}
+
+.alertBadge {
+    font-family: $secondary-font;
+    font-size: 0.58rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    padding: 0.18rem 0.45rem;
+    border-radius: 4px;
+}
+
+.statusOPEN {
+    background: rgba(212, 245, 76, 0.14);
+    color: $accent-lime;
+}
+
+.statusCAUTION {
+    background: rgba(251, 191, 36, 0.14);
+    color: #fbbf24;
+}
+
+.statusPERMIT {
+    background: rgba(148, 163, 184, 0.16);
+    color: #cbd5e1;
+}
+
+.alertTrail {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: $text-primary;
+}
+
+.alertNote {
+    font-size: 0.76rem;
+    line-height: 1.45;
+    color: $text-secondary;
+    margin: 0;
+}
+
+.seasonalGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.seasonalCard {
+    background-color: $bg-card;
+    border: 1px solid $border-color;
+    border-radius: 12px;
+    padding: 1.15rem 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    transition: border-color 0.2s ease, transform 0.15s ease;
+
+    &:hover {
+        border-color: rgba(212, 245, 76, 0.38);
+        transform: translateY(-2px);
+    }
+}
+
+.seasonalTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.seasonalRegion {
+    font-family: $secondary-font;
+    font-size: 0.58rem;
+    letter-spacing: 0.1em;
+    color: $text-muted;
+}
+
+.snowIcon {
+    color: $accent-lime;
+}
+
+.seasonalName {
+    font-family: $font-serif;
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: $text-primary;
+    margin: 0 0 0.2rem 0;
+}
+
+.seasonalTag {
+    font-size: 0.76rem;
+    color: $text-secondary;
+    margin: 0 0 0.9rem 0;
+}
+
+.seasonalFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.65rem;
+    margin-top: auto;
+    border-top: 1px solid $border-color;
+    font-size: 0.72rem;
+    color: $text-secondary;
+}

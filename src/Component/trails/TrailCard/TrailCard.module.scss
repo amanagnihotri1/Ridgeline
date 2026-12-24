@@ -1,0 +1,120 @@
+/* src/components/trails/TrailCard.module.scss */
+@import "../../../styles/variables.scss";
+
+.card {
+    background-color: $bg-card;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid $border-color;
+    transition: border-color 0.2s;
+    
+    &:hover {
+        border-color: rgba(255, 255, 255, 0.2);
+    }
+}
+
+.imageWrapper {
+    position: relative;
+    height: 160px;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+.difficulty {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(14, 17, 16, 0.7);
+    backdrop-filter: blur(6px);
+    color: $text-primary;
+    font-size: 0.65rem;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+}
+
+.bookmark {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(14, 17, 16, 0.55);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    color: $text-primary;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+
+    &:hover {
+        border-color: rgba(212, 245, 76, 0.5);
+        color: $accent-lime;
+    }
+
+    &.saved {
+        background: rgba(212, 245, 76, 0.18);
+        border-color: $accent-lime;
+        color: $accent-lime;
+    }
+}
+
+.body {
+    padding: 1rem;
+}
+
+.location {
+    font-size: 0.6rem;
+    letter-spacing: 0.08em;
+    color: $text-muted;
+    display: block;
+    margin-bottom: 0.3rem;
+}
+
+.name {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0 0 0.2rem 0;
+    font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+.tagline {
+    font-size: 0.75rem;
+    color: $text-secondary;
+    margin: 0 0 1rem 0;
+}
+
+.metrics {
+    display: flex;
+    gap: 0.8rem;
+    font-size: 0.68rem;
+    color: $text-secondary;
+    padding-bottom: 0.8rem;
+    border-bottom: 1px solid $border-color;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.6rem;
+    font-size: 0.72rem;
+    color: $text-secondary;
+}
+.linkText{
+    color: $text-secondary;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
+&:hover{
+    text-decoration: underline;
+    color: #f1eaea;
+    transition: 0.3s;
+}
+}

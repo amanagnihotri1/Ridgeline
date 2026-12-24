@@ -1,0 +1,232 @@
+@import '../../../styles/variables';
+
+.carouselWrapper {
+    width: 100%;
+    margin-bottom: 2.5rem;
+
+    :global(.slick-prev),
+    :global(.slick-next) {
+        z-index: 10;
+        width: 36px;
+        height: 36px;
+        background: rgba(14, 17, 16, 0.5);
+        backdrop-filter: blur(6px);
+        border: 1px solid $border-color;
+        border-radius: 50%;
+        transition: background 0.2s;
+
+        &:hover {
+            background: rgba(14, 17, 16, 0.85);
+        }
+    }
+
+    :global(.slick-prev) {
+        left: 20px;
+
+        &::before {
+            content: '‹';
+            font-size: 1.4rem;
+            color: $text-primary;
+        }
+    }
+
+    :global(.slick-next) {
+        right: 20px;
+
+        &::before {
+            content: '›';
+            font-size: 1.4rem;
+            color: $text-primary;
+        }
+    }
+
+    @media (max-width: $breakpoint-mobile) {
+
+        :global(.slick-prev),
+        :global(.slick-next) {
+            display: none !important; // Hide arrows on mobile
+        }
+    }
+}
+
+.heroCard {
+    position: relative;
+    min-height: 400px;
+    border-radius: 16px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1.5rem;
+    background-size: cover;
+    background-position: center;
+
+    @media (min-width: $breakpoint-mobile) {
+        padding: 2.5rem;
+        height: 380px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 0;
+    }
+}
+
+.content {
+    z-index: 2;
+}
+
+.tags {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.badge {
+    background: rgba(14, 17, 16, 0.6);
+    backdrop-filter: blur(8px);
+    font-size: 0.6rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+
+    @media (min-width: $breakpoint-mobile) {
+        font-size: 0.65rem;
+    }
+}
+
+.coords {
+    font-size: 0.65rem;
+    color: $text-muted;
+}
+
+.region {
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    color: $text-secondary;
+    display: block;
+}
+
+.title {
+    font-size: 2rem;
+    line-height: 1.1;
+    margin: 0.3rem 0;
+    font-weight: 400;
+    font-family: Georgia, "Times New Roman", Times, serif;
+    @media (min-width: $breakpoint-mobile) {
+        font-size: 2.5rem;
+    }
+}
+
+.description {
+    color: $text-secondary;
+    font-size: 0.8rem;
+    margin-bottom: 1.2rem;
+    max-width: 450px;
+
+    @media (min-width: $breakpoint-mobile) {
+        font-size: 0.85rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+.cta {
+    background-color: $accent-lime;
+    color: #0e1110;
+    border: none;
+    padding: 0.65rem 1.2rem;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.8rem;
+    cursor: pointer;
+    width: 100%;
+
+    @media (min-width: $breakpoint-mobile) {
+        width: auto;
+        padding: 0.7rem 1.3rem;
+    }
+
+    &:hover {
+        background-color: $accent-lime-hover;
+    }
+}
+
+.glanceBox {
+    z-index: 2;
+    width: 100%;
+    background: rgba(14, 17, 16, 0.75);
+    backdrop-filter: blur(12px);
+    border: 1px solid $border-color;
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    font-size: 0.7rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        width: 200px;
+        padding: 1rem;
+        font-size: 0.72rem;
+    }
+
+    .glanceTitle {
+        color: $text-muted;
+        font-size: 0.58rem;
+        letter-spacing: 0.08em;
+        display: block;
+        margin-bottom: 0.4rem;
+    }
+
+    .glanceRow {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.3rem;
+        color: $text-secondary;
+
+        span:last-child {
+            color: $text-primary;
+        }
+    }
+}
+
+// Custom Dots Styling for React-Slick
+.customDotsContainer {
+    position: absolute;
+    bottom: 12px;
+    width: 100%;
+    display: flex !important;
+    justify-content: center;
+
+    ul {
+        display: flex;
+        gap: 6px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+
+        li {
+            margin: 0;
+            width: auto;
+            height: auto;
+
+            &.slick-active {
+                .customDotBtn {
+                    background: $accent-lime;
+                    width: 20px;
+                    border-radius: 4px;
+                }
+            }
+        }
+    }
+}
+
+.customDotBtn {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    padding: 0;
+    transition: all 0.3s ease;
+}

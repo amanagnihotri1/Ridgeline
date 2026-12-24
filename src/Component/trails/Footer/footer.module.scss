@@ -1,0 +1,180 @@
+@import '../../../styles/variables.scss';
+
+.footer {
+    background-color: $bg-dark;
+    color: $text-primary;
+    font-family: $font-sans;
+    border-top: 1px solid $border-color;
+}
+
+.inner {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 2.5rem 1.25rem 1.75rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        padding: 3rem 2rem 2rem;
+    }
+}
+
+.topGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 2.25rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 3rem;
+    }
+}
+
+.brandCol {
+    max-width: 460px;
+}
+
+.kicker {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $accent-lime;
+    margin-bottom: 0.75rem;
+    font-weight: 500;
+}
+
+.headline {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    font-size: 1.85rem;
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: -0.015em;
+    color: $text-primary;
+    margin: 0 0 0.7rem 0;
+
+    @media (min-width: $breakpoint-mobile) {
+        font-size: 2.35rem;
+    }
+}
+
+.subtext {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: $text-secondary;
+    margin: 0;
+}
+
+.columnsGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(120px, 1fr));
+    gap: 2rem 3rem;
+    width: 100%;
+
+    @media (min-width: $breakpoint-mobile) {
+        width: auto;
+        gap: 2rem 5rem;
+    }
+}
+
+.linkCol {
+    display: flex;
+    flex-direction: column;
+}
+
+.colHeading {
+    font-size: 0.65rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: $text-secondary;
+    margin-bottom: 0.9rem;
+    font-weight: 500;
+}
+
+.linkList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+
+    a {
+        color: $text-primary;
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: $accent-lime;
+        }
+    }
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid $border-color;
+    margin: 2.25rem 0 1.4rem;
+}
+
+.legalRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    font-size: 0.75rem;
+    color: $text-secondary;
+
+    @media (min-width: $breakpoint-mobile) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+    }
+}
+
+.copyright {
+    color: $text-secondary;
+}
+
+.legalLinks {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    a {
+        color: $text-secondary;
+        text-decoration: none;
+        transition: color 0.2s ease;
+
+        &:hover {
+            color: $text-primary;
+        }
+    }
+}
+
+.bottomBar {
+    border-top: 1px solid $border-color;
+    padding: 1rem 1.25rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
+    color: $text-muted;
+
+    @media (min-width: $breakpoint-mobile) {
+        padding: 1rem 2rem;
+    }
+}
+
+.bottomInner {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    @media (min-width: $breakpoint-mobile) {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+    }
+}

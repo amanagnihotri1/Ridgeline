@@ -1,0 +1,176 @@
+@import '../../../styles/variables.scss';
+
+.weatherSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.heading {
+  font-family: $font-serif;
+  font-size: 1.6rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  color: $text-primary;
+  margin: 0;
+}
+
+.metaTag {
+  font-family: $secondary-font;
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+  color: $accent-lime;
+}
+
+.card {
+  background-color: $bg-card;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.currentRow {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  @media (min-width: $breakpoint-mobile) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.tempBlock {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.iconCircle {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: rgba(212, 245, 76, 0.1);
+  border: 1px solid rgba(212, 245, 76, 0.24);
+  color: $accent-lime;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.tempValue {
+  font-family: $font-serif;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1;
+  color: $text-primary;
+}
+
+.conditionText {
+  font-size: 0.78rem;
+  color: $text-secondary;
+  margin-top: 0.2rem;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem 1.25rem;
+
+  @media (min-width: 520px) {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.metricItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.metricLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: $secondary-font;
+  font-size: 0.56rem;
+  letter-spacing: 0.08em;
+  color: $text-muted;
+}
+
+.metricVal {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: $text-primary;
+}
+
+.forecastGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid $border-color;
+
+  @media (min-width: 520px) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.dayCard {
+  background-color: $bg-dark;
+  border: 1px solid $border-color;
+  border-radius: 10px;
+  padding: 0.7rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  text-align: center;
+}
+
+.dayLabel {
+  font-family: $secondary-font;
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  color: $text-muted;
+}
+
+.dayIcon {
+  color: $accent-lime;
+}
+
+.dayTemp {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: $text-primary;
+
+  span {
+    color: $text-muted;
+    font-weight: 400;
+  }
+}
+
+.dayRain {
+  font-family: $secondary-font;
+  font-size: 0.56rem;
+  color: $text-secondary;
+}
+
+.footerNote {
+  font-family: $secondary-font;
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  color: $text-muted;
+}

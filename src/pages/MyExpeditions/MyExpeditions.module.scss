@@ -1,0 +1,287 @@
+@import '../../styles/variables.scss';
+
+.pageShell {
+  min-height: calc(100vh - 64px);
+  background-color: $bg-dark;
+  color: $text-primary;
+  font-family: $font-sans;
+}
+
+.container {
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 3.5rem;
+
+  @media (min-width: $breakpoint-tablet) {
+    padding: 2.5rem 2.5rem 4rem;
+  }
+}
+
+.layoutGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: start;
+
+  @media (min-width: $breakpoint-tablet) {
+    grid-template-columns: 375px minmax(0, 1fr);
+    gap: 3.75rem;
+  }
+}
+
+/* ========================
+   RIGHT FILTER PANEL
+   ======================== */
+.filterCard {
+  background-color: #141816;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1.5rem;
+
+  @media (min-width: $breakpoint-mobile) {
+    padding: 1.85rem 2.1rem 2rem;
+  }
+}
+
+.cardTopBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.backLink {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #848c87;
+  font-family: $font-sans;
+  font-size: 0.76rem;
+  text-decoration: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $text-primary;
+  }
+}
+
+.resetBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #c5e05b;
+  font-family: $font-sans;
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $accent-lime;
+  }
+}
+
+.cardTitle {
+  font-family: $font-serif;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: $text-primary;
+  margin: 0 0 0.35rem 0;
+}
+
+.cardSubtitle {
+  font-family: $font-sans;
+  font-size: 0.82rem;
+  color: #848c87;
+  margin: 0 0 1.75rem 0;
+}
+
+.groupsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.4rem;
+
+  @media (min-width: $breakpoint-mobile) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1.85rem;
+  }
+}
+
+.customDateRow {
+  margin-top: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.datePickerLabel {
+  font-family: $secondary-font;
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b736e;
+}
+
+.mantineDateInput {
+  width: 100%;
+  min-height: 40px;
+  background-color: #171c19;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 7px;
+  color: $text-primary;
+  font-family: $font-sans;
+  font-size: 0.8rem;
+  transition: border-color 0.15s ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: rgba(212, 245, 76, 0.42);
+  }
+}
+
+.mantineDatePlaceholder {
+  color: #5e6661;
+}
+
+.mantineCalendarDropdown {
+  background-color: #151917;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: $text-primary;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+
+  :global(.mantine-DatePicker-calendarHeaderControl),
+  :global(.mantine-DatePicker-calendarHeaderLevel) {
+    color: $text-primary;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.06);
+    }
+  }
+
+  :global(.mantine-DatePicker-weekday) {
+    color: #6b736e;
+    font-family: $secondary-font;
+    font-size: 0.65rem;
+  }
+
+  :global(.mantine-DatePicker-day) {
+    color: $text-primary;
+    border-radius: 6px;
+
+    &:hover:not([data-selected]) {
+      background-color: rgba(255, 255, 255, 0.07);
+    }
+
+    &[data-outside] {
+      color: #4d5450;
+    }
+
+    &[data-in-range] {
+      background-color: rgba(212, 245, 76, 0.16);
+      color: $accent-lime;
+    }
+
+    &[data-selected],
+    &[data-first-in-range],
+    &[data-last-in-range] {
+      background-color: $accent-lime;
+      color: #0e1110;
+      font-weight: 600;
+    }
+  }
+}
+
+.selectionFooter {
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  margin-top: 1.85rem;
+  padding-top: 1.25rem;
+}
+
+.selectionKicker {
+  display: block;
+  font-family: $secondary-font;
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #6b736e;
+  margin-bottom: 0.45rem;
+}
+
+.selectionPrimary {
+  font-family: $font-sans;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: $text-primary;
+  margin: 0 0 0.2rem 0;
+}
+
+.selectionSecondary {
+  font-family: $font-sans;
+  font-size: 0.78rem;
+  color: #7c847f;
+  margin: 0;
+}
+
+.actionsRow {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-top: 1.35rem;
+
+  @media (min-width: 520px) {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+  }
+}
+
+.clearFiltersBtn {
+  height: 42px;
+  border-radius: 7px;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #d1d7d3;
+  font-family: $font-sans;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+
+  &:hover {
+    border-color: rgba(255, 255, 255, 0.24);
+    background-color: rgba(255, 255, 255, 0.03);
+    color: $text-primary;
+  }
+}
+
+.applyFiltersBtn {
+  height: 42px;
+  border-radius: 7px;
+  background-color: #d9f374;
+  border: none;
+  color: #0e1110;
+  font-family: $font-sans;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+
+  &:hover {
+    background-color: #cde863;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}

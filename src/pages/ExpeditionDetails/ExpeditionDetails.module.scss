@@ -1,0 +1,468 @@
+@import '../../styles/variables.scss';
+
+.container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem 4rem;
+
+    @media (min-width: 768px) {
+        padding: 2rem 2rem 5rem;
+    }
+}
+
+.topNotice {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.65rem;
+    letter-spacing: 0.08em;
+    color: #5e6560;
+    margin-bottom: 1.5rem;
+}
+
+.breadcrumbs {
+    font-size: 0.72rem;
+    color: #8e9590;
+    margin-bottom: 0.8rem;
+
+    span {
+        color: #5e6560;
+        margin: 0 0.4rem;
+    }
+}
+
+.headerSection {
+    margin-bottom: 2rem;
+
+    .privateTag {
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;
+        color: #5e6560;
+        display: block;
+        margin-bottom: 0.3rem;
+    }
+
+    .pageTitle {
+        font-size: 2.2rem;
+        font-weight: 400;
+        font-family: Georgia, "Times New Roman", Times, serif;
+        color: #f3f4f3;
+        margin: 0 0 0.4rem 0;
+
+        @media (min-width: 768px) {
+            font-size: 3rem;
+        }
+    }
+
+    .pageSub {
+        color: #8e9590;
+        font-size: 0.85rem;
+        margin-bottom: 1.5rem;
+    }
+}
+
+.tabsRow {
+    display: flex;
+    gap: 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 0.5rem;
+
+    button {
+        background: none;
+        border: none;
+        color: #5e6560;
+        font-size: 0.85rem;
+        cursor: pointer;
+        padding: 0;
+        position: relative;
+
+        &.activeTab {
+            color: #f3f4f3;
+            font-weight: 500;
+
+            &::after {
+                content: '';
+                position: absolute;
+                bottom: -7px;
+                left: 0;
+                width: 100%;
+                height: 2px;
+                background-color: #d4f54c;
+            }
+        }
+    }
+}
+
+// Main Layout (Left: Content, Right: Live Crew Chat)
+.mainLayout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: start;
+
+    @media (min-width: 1024px) {
+        grid-template-columns: 1fr 380px;
+        gap: 2.5rem;
+    }
+
+    &.mainLayoutSingle {
+        @media (min-width: 1024px) {
+            grid-template-columns: 1fr;
+        }
+    }
+}
+
+.gatedColumnGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.leftColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+// Trail Preview Card Inside Expedition
+.trailPreviewCard {
+    background-color: #151917;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    overflow: hidden;
+
+    .trailImgWrapper {
+        height: 180px;
+        width: 100%;
+        position: relative;
+
+        @media (min-width: 768px) {
+            height: 220px;
+        }
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .trailBadgeOverlay {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(14, 17, 16, 0.7);
+            backdrop-filter: blur(6px);
+            font-size: 0.65rem;
+            color: #f3f4f3;
+            padding: 0.25rem 0.6rem;
+            border-radius: 4px;
+            letter-spacing: 0.08em;
+        }
+    }
+
+    .trailInfo {
+        padding: 1.25rem;
+
+        .trailTitle {
+            font-size: 1.3rem;
+            font-weight: 500;
+            font-family: Georgia, "Times New Roman", Times, serif;
+            color: #f3f4f3;
+            margin: 0 0 0.4rem 0;
+        }
+
+        .trailStats {
+            font-size: 0.75rem;
+            color: #8e9590;
+        }
+    }
+}
+
+.crewHeaderRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.8rem;
+
+    h2 {
+        font-size: 1.4rem;
+        font-weight: 400;
+        color: #f3f4f3;
+        margin: 0;
+    }
+
+    .confirmedCount {
+        font-size: 0.72rem;
+        color: #8e9590;
+
+        strong {
+            color: #d4f54c;
+            font-size: 1rem;
+        }
+    }
+}
+
+.crewHeaderRight {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.leaveHeaderBtn {
+    background: none;
+    border: 1px solid rgba(248, 113, 113, 0.3);
+    color: #f87171;
+    font-size: 0.7rem;
+    font-weight: 500;
+    padding: 0.28rem 0.65rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+
+    &:hover {
+        background-color: rgba(248, 113, 113, 0.12);
+    }
+}
+
+.leaveNotice {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    background-color: rgba(248, 113, 113, 0.08);
+    border: 1px solid rgba(248, 113, 113, 0.25);
+    border-radius: 8px;
+    padding: 0.65rem 0.9rem;
+    margin-bottom: 0.9rem;
+    font-size: 0.76rem;
+    color: #fca5a5;
+
+    button {
+        background: none;
+        border: none;
+        color: #f3f4f3;
+        font-size: 0.72rem;
+        cursor: pointer;
+        text-decoration: underline;
+    }
+}
+
+.modalBackdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: rgba(10, 13, 12, 0.78);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.25rem;
+}
+
+.confirmModal {
+    width: 100%;
+    max-width: 400px;
+    background-color: #151917;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+
+    h3 {
+        font-family: $font-serif;
+        font-size: 1.35rem;
+        font-weight: 400;
+        color: $text-primary;
+        margin: 0 0 0.45rem 0;
+    }
+
+    p {
+        font-size: 0.8rem;
+        line-height: 1.5;
+        color: $text-secondary;
+        margin: 0 0 1.35rem 0;
+    }
+}
+
+.confirmKicker {
+    display: block;
+    font-family: $secondary-font;
+    font-size: 0.6rem;
+    letter-spacing: 0.14em;
+    color: #f87171;
+    margin-bottom: 0.35rem;
+}
+
+.confirmActions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.cancelConfirmBtn,
+.dangerConfirmBtn {
+    height: 38px;
+    border-radius: 7px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cancelConfirmBtn {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: $text-primary;
+
+    &:hover {
+        border-color: rgba(255, 255, 255, 0.28);
+    }
+}
+
+.dangerConfirmBtn {
+    background-color: #ef4444;
+    border: none;
+    color: #fff;
+
+    &:hover {
+        background-color: #dc2626;
+    }
+}
+
+.statusBarLine {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 4px;
+    margin-bottom: 1.2rem;
+
+    .statusSegment {
+        height: 4px;
+        background-color: rgba(255, 255, 255, 0.1);
+        border-radius: 2px;
+
+        &.filled {
+            background-color: #d4f54c;
+        }
+    }
+}
+
+.crewGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    @media (min-width: 600px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.checklistNotice {
+    background-color: rgba(212, 245, 76, 0.06);
+    border: 1px solid rgba(212, 245, 76, 0.15);
+    border-radius: 10px;
+    padding: 0.9rem 1rem;
+    font-size: 0.75rem;
+    color: #8e9590;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+
+    strong {
+        color: #f3f4f3;
+    }
+}
+
+.bottomGrid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+
+    @media (min-width: 768px) {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.infoCardBox {
+    background-color: #151917;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    .cardTopHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 0.8rem;
+
+        h3 {
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #f3f4f3;
+            margin: 0;
+        }
+
+        .cardBadge {
+            font-size: 0.6rem;
+            background: rgba(212, 245, 76, 0.1);
+            color: #d4f54c;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            letter-spacing: 0.06em;
+            font-weight: 600;
+        }
+    }
+
+    p {
+        font-size: 0.78rem;
+        color: #8e9590;
+        line-height: 1.4;
+        margin: 0 0 1.2rem 0;
+    }
+}
+
+.codeBox {
+    background-color: #0e1110;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+
+    .codeText {
+        font-family: monospace;
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: #f3f4f3;
+        letter-spacing: 0.1em;
+    }
+}
+
+.inviteFooterMeta {
+    font-size: 0.65rem;
+    color: #5e6560;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+.planList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+    font-size: 0.78rem;
+    color: #8e9590;
+
+    .planItem {
+        display: flex;
+        gap: 0.8rem;
+        align-items: flex-start;
+
+        strong {
+            color: #f3f4f3;
+            display: block;
+            margin-bottom: 0.1rem;
+        }
+    }
+}

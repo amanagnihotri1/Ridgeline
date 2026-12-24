@@ -1,0 +1,253 @@
+@import '../../../styles/variables.scss';
+
+.resultsPanel {
+  background-color: #141816;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  @media (min-width: $breakpoint-mobile) {
+    padding: 1.75rem 2rem;
+  }
+}
+
+.resultsTop {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #848c87;
+  font-family: $font-sans;
+  font-size: 0.78rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: color 0.15s ease;
+
+  &:hover {
+    color: $text-primary;
+  }
+}
+
+.resetLink {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #c5e05b;
+  font-family: $font-sans;
+  font-size: 0.76rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    color: $accent-lime;
+  }
+}
+
+.resultsHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  padding-bottom: 1.1rem;
+}
+
+.resultsTitle {
+  font-family: $font-serif;
+  font-size: 1.9rem;
+  font-weight: 400;
+  color: $text-primary;
+  margin: 0 0 0.25rem 0;
+}
+
+.resultsSub {
+  font-family: $font-sans;
+  font-size: 0.8rem;
+  color: #848c87;
+  margin: 0;
+}
+
+.countBadge {
+  font-family: $secondary-font;
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: $accent-lime;
+  background-color: rgba(212, 245, 76, 0.1);
+  border: 1px solid rgba(212, 245, 76, 0.25);
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  @media (min-width: 640px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.expeditionCard {
+  background-color: #171c19;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+
+  &:hover {
+    border-color: rgba(212, 245, 76, 0.35);
+    transform: translateY(-2px);
+  }
+}
+
+.cardMedia {
+  position: relative;
+  height: 140px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.statusTag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(14, 17, 16, 0.78);
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: $accent-lime;
+  font-family: $secondary-font;
+  font-size: 0.58rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.22rem 0.5rem;
+  border-radius: 4px;
+}
+
+.roleTag {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(14, 17, 16, 0.78);
+  backdrop-filter: blur(6px);
+  color: $text-primary;
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+.cardBody {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.location {
+  font-family: $secondary-font;
+  font-size: 0.58rem;
+  letter-spacing: 0.09em;
+  color: $text-muted;
+  margin-bottom: 0.3rem;
+}
+
+.cardTitle {
+  font-family: $font-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: $text-primary;
+  margin: 0 0 0.25rem 0;
+}
+
+.dateMeta {
+  font-size: 0.74rem;
+  color: $text-secondary;
+  margin-bottom: 0.85rem;
+}
+
+.metricsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.7rem;
+  color: $text-secondary;
+  padding-bottom: 0.8rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0.75rem;
+  margin-top: auto;
+  font-size: 0.74rem;
+  color: $text-secondary;
+}
+
+.openLink {
+  color: $accent-lime;
+  font-weight: 600;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.emptyState {
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  border: 1px dashed rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+
+  h3 {
+    font-family: $font-serif;
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: $text-primary;
+    margin: 0 0 0.4rem 0;
+  }
+
+  p {
+    font-size: 0.8rem;
+    color: $text-secondary;
+    margin: 0 0 1.2rem 0;
+  }
+}
+
+.clearBtn {
+  background-color: $accent-lime;
+  color: #0e1110;
+  border: none;
+  border-radius: 7px;
+  padding: 0.6rem 1.15rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $accent-lime-hover;
+  }
+}

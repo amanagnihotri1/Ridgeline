@@ -1,0 +1,155 @@
+@import '../../../styles/variables.scss';
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(10, 13, 12, 0.78);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+}
+
+.modalCard {
+  width: 100%;
+  max-width: 420px;
+  background-color: $bg-card;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 1.6rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  color: $text-primary;
+  font-family: $font-sans;
+}
+
+.topRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.kicker {
+  display: block;
+  font-family: $secondary-font;
+  font-size: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: $accent-lime;
+  margin-bottom: 0.3rem;
+}
+
+.title {
+  font-family: $font-serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  margin: 0 0 0.25rem 0;
+  color: $text-primary;
+}
+
+.subtitle {
+  font-size: 0.78rem;
+  color: $text-secondary;
+  margin: 0;
+}
+
+.closeBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: transparent;
+  border: 1px solid $border-color;
+  color: $text-secondary;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+
+  &:hover {
+    color: $text-primary;
+    border-color: rgba(255, 255, 255, 0.25);
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.95rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+
+  label {
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: #d6dbd7;
+  }
+
+  input,
+  select {
+    height: 40px;
+    padding: 0 0.8rem;
+    border-radius: 7px;
+    background-color: $bg-dark;
+    border: 1px solid $border-color;
+    color: $text-primary;
+    font-family: $font-sans;
+    font-size: 0.82rem;
+    outline: none;
+
+    &:focus {
+      border-color: rgba(212, 245, 76, 0.45);
+    }
+  }
+}
+
+.error {
+  font-size: 0.74rem;
+  color: #f87171;
+  margin: 0;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.cancelBtn {
+  height: 40px;
+  border-radius: 7px;
+  background: transparent;
+  border: 1px solid $border-color;
+  color: $text-secondary;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover {
+    color: $text-primary;
+    border-color: rgba(255, 255, 255, 0.2);
+  }
+}
+
+.submitBtn {
+  height: 40px;
+  border-radius: 7px;
+  background-color: $accent-lime;
+  border: none;
+  color: #0e1110;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover {
+    background-color: $accent-lime-hover;
+  }
+}
